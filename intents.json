@@ -1,0 +1,176 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hello",
+        "hi",
+        "hey chatbot",
+        "good morning",
+        "can you help me with cyber safety"
+      ],
+      "keywords": ["hello", "hi", "help"],
+      "responses": [
+        "Hello! I can help you learn about phishing, malware, passwords, safe browsing, social engineering, device security, and software updates.",
+        "Hi! Ask me a cyber safety question, and I will explain it in simple language."
+      ],
+      "tips": ["Try: How do I spot a phishing email?"]
+    },
+    {
+      "tag": "phishing",
+      "patterns": [
+        "what is phishing",
+        "how do I identify a phishing email",
+        "someone sent me a suspicious link",
+        "how can I avoid fake login pages",
+        "is this email asking for my password safe"
+      ],
+      "keywords": ["phishing", "fake email", "suspicious link", "fake login", "scam email"],
+      "responses": [
+        "Phishing is a trick where attackers pretend to be a trusted person or company to steal passwords, money, or personal information. Check the sender, look for urgent language, avoid unexpected links, and never enter passwords from a link you do not trust.",
+        "A phishing message often creates panic, offers a prize, asks for login details, or uses a strange sender address. When in doubt, open the official website yourself instead of clicking the message link."
+      ],
+      "tips": [
+        "Hover over links to preview the real address.",
+        "Do not share one-time passwords or verification codes.",
+        "Report suspicious emails to your organization or email provider."
+      ]
+    },
+    {
+      "tag": "malware",
+      "patterns": [
+        "what is malware",
+        "how does malware infect a computer",
+        "my laptop is acting strange",
+        "how do I avoid viruses",
+        "what should I do after downloading a suspicious file"
+      ],
+      "keywords": ["malware", "virus", "trojan", "ransomware", "suspicious file"],
+      "responses": [
+        "Malware is harmful software such as viruses, spyware, ransomware, or trojans. It can steal data, damage files, or lock your device. Avoid unknown downloads, scan files, and keep security tools updated.",
+        "If you think you opened malware, disconnect from the internet, run a trusted security scan, change passwords from another clean device, and ask a trusted technical person for help."
+      ],
+      "tips": [
+        "Download apps only from official sources.",
+        "Do not open unexpected attachments.",
+        "Back up important files regularly."
+      ]
+    },
+    {
+      "tag": "password_security",
+      "patterns": [
+        "how do I create a strong password",
+        "what makes a password safe",
+        "should I reuse passwords",
+        "is password manager safe",
+        "how long should my password be"
+      ],
+      "keywords": ["password", "passphrase", "password manager", "reuse password", "strong password"],
+      "responses": [
+        "Use long, unique passwords for every account. A passphrase like several random words is easier to remember and harder to guess. A password manager can safely store unique passwords for you.",
+        "A strong password is long, unique, and not based on personal details. Do not reuse it across sites, because one leaked password can unlock many accounts."
+      ],
+      "tips": [
+        "Use at least 12 to 16 characters.",
+        "Turn on multi-factor authentication.",
+        "Never share passwords in chat, email, or phone calls."
+      ]
+    },
+    {
+      "tag": "safe_browsing",
+      "patterns": [
+        "how can I browse safely",
+        "is this website safe",
+        "what is https",
+        "how do I avoid unsafe websites",
+        "should I click pop up ads"
+      ],
+      "keywords": ["safe browsing", "https", "website safe", "pop up", "browser"],
+      "responses": [
+        "Safe browsing means using trusted websites, checking the address bar, avoiding suspicious pop-ups, and not downloading files from unknown pages. HTTPS is helpful, but it does not guarantee a website is honest.",
+        "Before entering personal information, check the website spelling, look for HTTPS, and make sure you reached the site directly instead of through a suspicious link."
+      ],
+      "tips": [
+        "Keep your browser updated.",
+        "Use bookmarks for important sites like banking.",
+        "Close pop-ups that claim your device is infected."
+      ]
+    },
+    {
+      "tag": "social_engineering",
+      "patterns": [
+        "what is social engineering",
+        "someone is asking for my otp",
+        "how do scammers manipulate people",
+        "a caller says they are from support",
+        "how do I handle urgent security calls"
+      ],
+      "keywords": ["social engineering", "otp", "verification code", "support call", "manipulate"],
+      "responses": [
+        "Social engineering is when attackers manipulate people instead of hacking systems directly. They may use fear, urgency, authority, or friendliness to make you reveal sensitive information.",
+        "If someone asks for your password, OTP, or remote access, pause and verify through an official contact method. Real support teams should not need your password or one-time code."
+      ],
+      "tips": [
+        "Slow down when a message feels urgent.",
+        "Verify identities using official phone numbers or websites.",
+        "Do not approve login prompts you did not request."
+      ]
+    },
+    {
+      "tag": "device_security",
+      "patterns": [
+        "how do I secure my phone",
+        "how do I protect my laptop",
+        "what device security steps should I follow",
+        "is screen lock important",
+        "how can I keep my device safe"
+      ],
+      "keywords": ["device security", "phone", "laptop", "screen lock", "device safe"],
+      "responses": [
+        "Protect your device with a screen lock, updates, trusted apps, backups, and device tracking. Avoid leaving your phone or laptop unlocked in public places.",
+        "Good device security starts with a strong lock, updated software, careful app permissions, and backups in case the device is lost, stolen, or infected."
+      ],
+      "tips": [
+        "Use PIN, fingerprint, or face unlock.",
+        "Review app permissions.",
+        "Enable find-my-device features."
+      ]
+    },
+    {
+      "tag": "software_updates",
+      "patterns": [
+        "why are software updates important",
+        "should I update my apps",
+        "are updates necessary",
+        "what happens if I ignore updates",
+        "how often should I update software"
+      ],
+      "keywords": ["update", "patch", "software update", "security update", "app update"],
+      "responses": [
+        "Software updates often fix security weaknesses that attackers can exploit. Updating your operating system, browser, and apps is one of the simplest ways to stay safer.",
+        "Do not ignore security updates. They patch known problems, improve stability, and reduce the chance that malware can use old vulnerabilities."
+      ],
+      "tips": [
+        "Turn on automatic updates where possible.",
+        "Restart when updates ask for it.",
+        "Update browsers and messaging apps quickly."
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "thank you",
+        "thanks",
+        "that helped",
+        "great answer",
+        "bye"
+      ],
+      "keywords": ["thanks", "thank", "bye"],
+      "responses": [
+        "You are welcome! Stay curious and cautious online.",
+        "Happy to help. A small pause before clicking can prevent a big problem."
+      ],
+      "tips": ["Ask another question any time."]
+    }
+  ]
+}
